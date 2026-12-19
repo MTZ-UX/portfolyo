@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim | Mehmet Tuğra Zambak</title>
+    <meta name="description" content="Mehmet Tuğra Zambak ile iletişime geçin: iletişim formu, e-posta, telefon ve kampüs konumu.">
+    <meta name="author" content="Mehmet Tuğra Zambak">
+    <meta name="theme-color" content="#0A101F">
+    <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="stylesheet" href="assets/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <noscript><style>.reveal{opacity:1;transform:none}</style></noscript>
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <a class="skip-link" href="#icerik">İçeriğe geç</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">MT<span>Z</span></a>
+            <nav class="main-nav" aria-label="Ana menü">
+                <ul>
+                    <li><a href="index.html">Anasayfa</a></li>
+                    <li><a href="hakkinda.html">Hakkımda</a></li>
+                    <li><a href="projelerim.html">Projelerim</a></li>
+                    <li><a href="iletisim.html" class="active">İletişim</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Menüyü aç" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="page-hero">
+        <div class="container">
+            <h1>İletişim</h1>
+            <p>Bir sorunuz ya da iş birliği teklifiniz mi var? Formu doldurmanız yeterli.</p>
+        </div>
+    </section>
+
+    <main id="icerik" class="container section-padding">
+        <div class="contact-layout">
+
+            <!-- Form -->
+            <section class="form-panel reveal" aria-labelledby="form-baslik">
+                <h2 id="form-baslik">Mesaj Gönder</h2>
+                <form id="contact-form" action="mailto:20251011571@std.nisantasi.edu.tr" method="post" enctype="text/plain" novalidate>
+                    <div class="form-group">
+                        <label for="name">Ad Soyad <span class="req">*</span></label>
+                        <input type="text" id="name" name="name" required autocomplete="name" placeholder="Adınız ve soyadınız">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">E-posta <span class="req">*</span></label>
+                        <input type="email" id="email" name="email" required autocomplete="email" placeholder="ornek@ornek.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Konu</label>
+                        <input type="text" id="subject" name="subject" placeholder="Mesajınızın konusu">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mesajınız <span class="req">*</span></label>
+                        <textarea id="message" name="message" rows="6" required placeholder="Bana iletmek istediğiniz şeyi buraya yazın..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        Mesajı Gönder <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                </form>
+                <p class="form-note">
+                    <i class="fa-solid fa-circle-info"></i> Gönder'e bastığınızda mesajınız e-posta
+                    uygulamanızda hazır olarak açılır; göndermek için uygulamadan "Gönder"e basmanız yeterli.
+                </p>
+            </section>
+
+            <!-- Bilgiler ve harita -->
+            <aside class="info-panel reveal">
+                <h2>İletişim Bilgileri</h2>
+                <address class="address-block">
+                    <div class="info-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h3>E-posta</h3>
+                            <p><a href="mailto:20251011571@std.nisantasi.edu.tr">20251011571@std.nisantasi.edu.tr</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h3>Telefon</h3>
+                            <p><a href="tel:+905070308897">+90 507 030 88 97</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h3>Kampüs</h3>
+                            <p>Nişantaşı Üniversitesi · Kağıthane / İstanbul</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-brands fa-github"></i>
+                        <div>
+                            <h3>GitHub</h3>
+                            <p><a href="https://github.com/MTZ-UX" target="_blank" rel="noopener">github.com/MTZ-UX</a></p>
+                        </div>
+                    </div>
+                </address>
+
+                <div class="map-wrapper">
+                    <h3>Kampüs Konumu</h3>
+                    <iframe
+                        class="map-frame"
+                        src="https://www.google.com/maps?q=Ni%C5%9Fanta%C5%9F%C4%B1%20%C3%9Cniversitesi%20Ka%C4%9F%C4%B1thane%20Kamp%C3%BCs%C3%BC&output=embed"
+                        title="Nişantaşı Üniversitesi Kağıthane Kampüsü haritası"
+                        loading="lazy"
+                        allowfullscreen
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Ni%C5%9Fanta%C5%9F%C4%B1+%C3%9Cniversitesi+Ka%C4%9F%C4%B1thane+Kamp%C3%BCs%C3%BC" target="_blank" rel="noopener">
+                        <i class="fa-solid fa-diamond-turn-right"></i> Google Haritalar'da yol tarifi al
+                    </a>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <a href="index.html" class="logo">MT<span>Z</span></a>
+                <p class="footer-desc">
+                    Nişantaşı Üniversitesi'nde Bilgisayar Programcılığı okuyan bir öğrencinin,
+                    HTML5, CSS3 ve JavaScript ile sıfırdan kodladığı kişisel sitesi.
+                </p>
+            </div>
+            <div>
+                <h3>Sayfalar</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Anasayfa</a></li>
+                    <li><a href="hakkinda.html">Hakkımda</a></li>
+                    <li><a href="projelerim.html">Projelerim</a></li>
+                    <li><a href="iletisim.html">İletişim</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>İletişim</h3>
+                <ul class="footer-contact">
+                    <li><i class="fa-solid fa-envelope"></i> <a href="mailto:20251011571@std.nisantasi.edu.tr">20251011571@std.nisantasi.edu.tr</a></li>
+                    <li><i class="fa-solid fa-phone"></i> <a href="tel:+905070308897">+90 507 030 88 97</a></li>
+                    <li><i class="fa-solid fa-location-dot"></i> Kağıthane · İstanbul</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Beni Takip Et</h3>
+                <div class="social-links">
+                    <a href="https://github.com/MTZ-UX" target="_blank" rel="noopener" aria-label="GitHub profilim"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container footer-bottom-inner">
+                <p>&copy; <span id="year">2026</span> Mehmet Tuğra Zambak. Tüm hakları saklıdır.</p>
+                <p>Bu site HTML5, CSS3 ve JavaScript ile sıfırdan kodlandı.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
